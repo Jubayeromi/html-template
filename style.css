@@ -1,0 +1,331 @@
+    body{
+        background-color: #191919;
+        margin: 0;
+        padding: 0;
+    }
+  
+    .buildbox{
+         background-color: #191919;
+        color: white;
+        height: 600px;
+        display: flex;
+        margin-top: 150px;
+       
+    }
+    .buildbox h1{
+margin-left: 100px;
+font-size: 45px;
+line-height: 1.3;
+ font-family: "Poppins", sans-serif;
+  font-weight: 150;
+  font-style: normal;
+    }
+    .buildbox p{
+        width: 700px;
+        margin-left: 100px;
+    font-size: 25px;
+    line-height: 1.5;
+    font-family: "Poppins", sans-serif;
+  
+  font-style: normal;
+    
+    }
+    .rightbox{
+        
+        background-color: rgb(0, 0, 0);
+        color: white;
+        width: 0500px;
+        height: 350px;
+        margin-left: 80px;
+        border-radius: 8px;
+        
+    }
+    .rightbox h1{
+        margin-left: 65px;
+    }
+    .rightbox p{
+margin-left: 70px;
+width: 400px;
+    }
+    .button button{
+        margin-left: 100px;
+        width: 110px;
+        height: 50px;
+        border-radius: 12px;
+        background-color: #428bca;
+        font-size: medium;
+        font-family: "Poppins", sans-serif;
+        font-weight: bold;
+        border: 2px solid black;
+    }
+   
+    
+    .icon1{
+        height: 22px;
+        width: 24px;
+        fill: #CCCCCC;        
+        margin-top: 40px;
+        padding-right: 12px;
+        
+    }
+
+    .icon2 {
+      height: 24px;
+        width: 26px;
+        fill: #CCCCCC;    
+        margin-top: 36px;
+        padding-right: 12px;
+        
+    }
+    .icon3 {
+        height: 24px;
+        width: 26px;
+        fill: #CCCCCC;    
+        margin-top: 35px;
+        margin-right: 12px;   
+    }
+
+.services {
+   background-color: black;
+        color: white;
+        width: 100%;
+        height: 700px;
+        display: flex;
+}
+.services h1 {
+  margin-top: 75px;
+  margin-left: 90px;
+  margin-right: 500px;
+  font-size: 40px;
+ font-family: "Poppins", sans-serif;
+  font-weight: 150;
+  font-style: normal;
+}
+
+.service-item {
+  display: flex;
+  align-items: flex-start; /* icon aligns with text top */
+
+ margin-top: 60px;
+}
+
+.service-item .icon1 .icon2 .icon3 {
+  width: 40px;
+  height: 40px;
+  background: #111827; /* dark square background */
+  display: flex;
+  
+  
+  border-radius: 8px;
+  margin-right: 15px;
+  
+  
+}
+
+
+.text h2{
+   font-size: 35px;
+line-height: 1.3;
+ font-family: "Poppins", sans-serif;
+  font-weight: 150;
+  font-style: normal;
+}
+
+.service-item .text p {
+  margin: 5px 0 0;
+
+  color: #9ca3af;
+   font-size: 20px;
+    line-height: 1;
+    font-family: "Poppins", sans-serif;
+}
+.serv{
+   
+   display: flex;
+   flex-direction: column;
+}
+.ourwork{
+  width: 100%;
+  height: 430px;
+  background-color: #191919 ;
+  color: white;
+}
+.ourwork h1{
+  margin-left: 170px;
+  margin-top: 80px;
+  font-size: 45px;
+ font-family: "Poppins", sans-serif;
+  font-weight: 150;
+  font-style: normal;
+}
+.box {
+  height: 210px;
+  width: 340px;
+ border-radius: 7px;
+ background-color: black;
+}
+.boxes{
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.contact{
+  height: 500px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: flex;
+}
+.contactus{
+  width: 60%;
+  padding-top: 50px;
+}
+
+.contactus h1{
+   font-size: 45px;
+ font-family: "Poppins", sans-serif;
+  font-weight: 150;
+  font-style: normal;
+  margin-left: 80px;
+}
+
+.contactus p{
+   font-size: 20px;
+    line-height: 1.5;
+    font-family: "Poppins", sans-serif;
+  margin-left: 81px;
+  font-style: normal;
+    
+}
+.rscontact{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 55px;
+}
+.rscontact p{
+ font-size: 20px;
+    line-height: 1;
+    font-family: "Poppins", sans-serif;
+  
+  font-style: normal;
+}
+.rscontact .links{
+  text-decoration: none;
+  color: white;
+}
+
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+  .buildbox {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    margin-top: 50px;
+  }
+
+  .buildbox h1,
+  .buildbox p {
+    margin-left: 0;
+    width: 90%;
+  }
+
+  .rightbox {
+    margin: 20px 0 0 0;
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .services {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .services h1 {
+    margin: 0 auto 30px auto;
+    text-align: center;
+  }
+
+  .service-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .ourwork h1 {
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .boxes {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .box {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .contact {
+    flex-direction: column;
+    padding: 30px 20px;
+    height: auto;
+    text-align: center;
+  }
+
+  .contactus,
+  .rscontact {
+    width: 100%;
+    margin: 0;
+    padding: 20px 0;
+  }
+
+  .rscontact {
+    align-items: center;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .buildbox h1 {
+    font-size: 32px;
+  }
+
+  .buildbox p {
+    font-size: 18px;
+  }
+
+  .button button {
+    width: 100px;
+    height: 40px;
+    margin-left: 0;
+  }
+
+  .services h1 {
+    font-size: 30px;
+  }
+
+  .text h2 {
+    font-size: 24px;
+  }
+
+  .service-item .text p {
+    font-size: 16px;
+  }
+
+  .ourwork h1 {
+    font-size: 30px;
+  }
+
+  .contactus h1 {
+    font-size: 30px;
+  }
+}
